@@ -52,7 +52,7 @@ export const projects = {
       tags: ['TypeScript', 'Machine Learning', 'Sustainability'],
       blurb:
         'Being built by me and 3 friends: ML models that give construction agencies a report on how much heat and greenhouse gas is released into the environment during the construction phase.',
-      repo: 'https://github.com/Lakshya-0601/Envelope',
+      repo: 'https://github.com/LakshyaDaga-0601/Envelope',
     },
     {
       name: 'Frill & Flair',
