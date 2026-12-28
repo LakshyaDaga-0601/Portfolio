@@ -67,7 +67,7 @@ export const projects = {
       tags: ['Next.js', 'Firebase', 'WebSockets', 'Chrome extension'],
       blurb:
         'Movie night with friends, even when you are apart: watch Netflix, JioHotstar and Prime Video in perfect sync, with shared play, pause and seek plus live chat and emoji reactions.',
-      repo: 'https://github.com/Lakshya-0601/watch-party',
+      repo: 'https://github.com/LakshyaDaga-0601/watch-party',
       site: 'https://reelroom-vz4n.onrender.com',
     },
   ],
@@ -110,7 +110,7 @@ export const goals = {
 export const contact = {
   email: 'lakshya.daga2026@vitstudent.ac.in', // clicking it opens Gmail compose, pre-addressed
   links: [
-    { label: 'GitHub', url: 'https://github.com/Lakshya-0601' },
+    { label: 'GitHub', url: 'https://github.com/LakshyaDaga-0601' },
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/lakshya-daga-384207443/' },
     { label: 'Instagram', url: 'https://www.instagram.com/lakshya_tf/' },
   ],
